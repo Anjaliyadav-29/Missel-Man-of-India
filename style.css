@@ -1,0 +1,57 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+   
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: #21183d;
+   
+}      
+#main #card{
+    width: 380px;
+    height: 480px;
+    background-color: antiquewhite;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 50px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+#card #circle{
+    width: 100px;
+    height: 100px;
+    background-position: left;
+    border-radius: 50%;
+     border: 1px solid #8f652c;
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/A._P._J._Abdul_Kalam.jpg/250px-A._P._J._Abdul_Kalam.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail");
+    background-size: cover;
+    transform: translate(-10px);
+}
+#card h1{
+   color:#17112e;
+   font-size: 30px;
+   margin-top: 15px;
+}
+#card p{
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+#card button{
+    width: 100px;
+    height: 50px;
+    background-color: #21183d;
+    border-radius: 20px;
+    margin-top: 20px;
+    color: aliceblue;
+    font-weight: bold;
+}
